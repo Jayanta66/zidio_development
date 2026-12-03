@@ -1,13 +1,13 @@
 
-<h1>Full Stack Event Feedback Management System</h1>
+<h1>Keystone project</h1>
 
 <h1>Full Stack Website(This site you may visit from 9 AM to 9 PM . If you are unable to visit due to server down just let me know , i would like to  turn on the server.):<h1>
-<h1> https://fullstack-web-app-developed-by-jayanta.joyjagatbondu.com/</h1>
+<h1> https://keystone-porject-of-zidio-development-developed-by-jayanta.joyjagatbondu.com</h1>
 
 <h1>Contact : 8910425824</h1>
 
-<h1>GitHub Project: https://github.com/Jayanta66/EventManagementInternship.git</h1>
-<h1>Full Stack Website: https://fullstack-web-app-developed-by-jayanta.joyjagatbondu.com/</h1>
+<h1>GitHub Project: https://github.com/Jayanta66/zidio_development.git</h1>
+<h1>Full Stack Website: https://keystone-porject-of-zidio-development-developed-by-jayanta.joyjagatbondu.com/</h1>
 
 <h1>Internship Details :</h1>
 

@@ -1,4 +1,4 @@
-const BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:6969';
+const BASE = import.meta.env.VITE_API_BASE_URL || 'https://keystone-porject-of-zidio-development-db-developed-by-jayanta.joyjagatbondu.com';
 export function getToken(){ return localStorage.getItem('keystone_token'); }
 export function setToken(token){ if(token) localStorage.setItem('keystone_token', token); else localStorage.removeItem('keystone_token'); }
 export async function api(path, options={}) {
